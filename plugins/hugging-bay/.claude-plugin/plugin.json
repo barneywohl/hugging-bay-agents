@@ -1,7 +1,7 @@
 {
   "name": "hugging-bay",
-  "version": "0.1.0",
-  "description": "Find an open model that fits this machine and get the exact file, size and SHA-256. No key.",
+  "version": "0.1.2",
+  "description": "Find open-weight models, check hardware fit, and inspect exact files, sizes and SHA-256 hashes.",
   "author": {
     "name": "Hugging Bay",
     "url": "https://huggingbay.xyz"
@@ -15,5 +15,12 @@
     "llama.cpp",
     "models",
     "mcp"
-  ]
+  ],
+  "displayName": "Hugging Bay",
+  "repository": "https://github.com/barneywohl/hugging-bay-agents",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://huggingbay.xyz/privacy",
+  "documentationUrl": "https://huggingbay.xyz/docs/for-agents.md",
+  "supportUrl": "https://huggingbay.xyz/contact",
+  "termsOfServiceUrl": "https://huggingbay.xyz/terms"
 }
