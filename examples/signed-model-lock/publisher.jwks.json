@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "alg": "EdDSA",
+      "crv": "Ed25519",
+      "kid": "hbay-cli-model-proof-20261205",
+      "kty": "OKP",
+      "use": "sig",
+      "x": "nSt5dN6J5R25rPYIpLfJKiIFAvpmeqhVew6expQtdhQ"
+    }
+  ]
+}

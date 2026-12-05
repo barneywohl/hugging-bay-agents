@@ -1,0 +1,24 @@
+{
+  "authority": "hugging-bay-catalog",
+  "files": [
+    {
+      "artifactId": "hf-model-qwen-qwen2-5-0-5b-instruct-gguf",
+      "downloadUrl": "https://huggingbay.xyz/api/downloads/hf-model-qwen-qwen2-5-0-5b-instruct-gguf/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "format": "gguf",
+      "license": "apache-2.0",
+      "path": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "size": 491400032
+    }
+  ],
+  "note": "Pins exact bytes by SHA-256 and size. Not a safety check or a license grant; read the license before use.",
+  "schema": "hugging-bay.hb-lock.v2",
+  "signature": {
+    "alg": "EdDSA",
+    "kid": "hbay-cli-model-proof-20261205",
+    "schema": "hugging-bay.hb-lock-signature.v1",
+    "value": "jcd6SPOO94fJTDAkTsPNHqFj-Nf75oi9zVTLfHqPUO48q0lisPI-SW8dCc-7ieU0p8rAaK-0k25ND850QUgeBA"
+  }
+}
