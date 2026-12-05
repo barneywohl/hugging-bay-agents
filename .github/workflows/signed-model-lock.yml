@@ -1,0 +1,27 @@
+name: Verify the example signed model lock
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/signed-model-lock.yml
+      - examples/signed-model-lock/**
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: barneywohl/homebrew-hbay/verify-model-lock@f9f3e93252c2a612eaddfa2a1e9c90782e82f4e3
+        with:
+          lock: examples/signed-model-lock/hb.lock
+          publisher-jwks: examples/signed-model-lock/publisher.jwks.json
+          model-dir: ${{ runner.temp }}/hbay-models
